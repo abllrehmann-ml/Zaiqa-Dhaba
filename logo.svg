@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0%" stop-color="#2A1A35"/>
+      <stop offset="100%" stop-color="#1B1024"/>
+    </radialGradient>
+  </defs>
+
+  <!-- outer dashed ring (ticket perforation echo) -->
+  <circle cx="100" cy="100" r="96" fill="none" stroke="#F2A93B" stroke-width="2" stroke-dasharray="4 6"/>
+  <!-- main badge -->
+  <circle cx="100" cy="100" r="88" fill="url(#bg)" stroke="#F2A93B" stroke-width="4"/>
+  <circle cx="100" cy="100" r="78" fill="none" stroke="#D6336C" stroke-width="1.4" stroke-dasharray="2 5" opacity="0.85"/>
+
+  <!-- sunburst rays (truck-art parking-lamp motif) -->
+  <g stroke="#F2A93B" stroke-width="2.4" stroke-linecap="round" opacity="0.9">
+    <line x1="100" y1="26" x2="100" y2="40"/>
+    <line x1="100" y1="160" x2="100" y2="174"/>
+    <line x1="26" y1="100" x2="40" y2="100"/>
+    <line x1="160" y1="100" x2="174" y2="100"/>
+    <line x1="46" y1="46" x2="56" y2="56"/>
+    <line x1="144" y1="144" x2="154" y2="154"/>
+    <line x1="46" y1="154" x2="56" y2="144"/>
+    <line x1="144" y1="56" x2="154" y2="46"/>
+  </g>
+
+  <!-- mirror-work dots -->
+  <g fill="#0E7C7B">
+    <circle cx="100" cy="34" r="3"/>
+    <circle cx="100" cy="166" r="3"/>
+    <circle cx="34" cy="100" r="3"/>
+    <circle cx="166" cy="100" r="3"/>
+  </g>
+
+  <!-- karahi / serving pot silhouette -->
+  <g>
+    <path d="M62 104 Q62 138 100 138 Q138 138 138 104 Z" fill="#F2A93B"/>
+    <path d="M62 104 Q62 138 100 138 Q138 138 138 104 Z" fill="none" stroke="#1B1024" stroke-width="2.5"/>
+    <ellipse cx="100" cy="104" rx="38" ry="9" fill="#FBF3E3"/>
+    <ellipse cx="100" cy="104" rx="38" ry="9" fill="none" stroke="#1B1024" stroke-width="2.5"/>
+    <!-- handles -->
+    <path d="M60 100 q-14 0 -14 12" fill="none" stroke="#D6336C" stroke-width="5" stroke-linecap="round"/>
+    <path d="M140 100 q14 0 14 12" fill="none" stroke="#D6336C" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <!-- steam -->
+  <g fill="none" stroke="#FBF3E3" stroke-width="3" stroke-linecap="round" opacity="0.85">
+    <path d="M86 90 Q80 78 88 68 Q96 58 90 46"/>
+    <path d="M100 92 Q94 80 102 70 Q110 60 104 48"/>
+    <path d="M114 90 Q108 78 116 68 Q124 58 118 46"/>
+  </g>
+</svg>
